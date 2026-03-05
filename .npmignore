@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+*.tsbuildinfo
+.DS_Store
+src/
+tests/
+tsconfig.json
+vitest.config.ts
+tsup.config.ts
+.gitignore
+.npmignore
+.prettierrc.json
+.prettierignore
+.eslintrc.json
+.eslintignore

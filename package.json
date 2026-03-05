@@ -1,0 +1,79 @@
+{
+  "name": "devlin-utils",
+  "version": "0.1.0",
+  "description": "A general-purpose utility library for strings, arrays, objects, and dates — with a CLI.",
+  "author": "Clement",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "devlin-utils": "./dist/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./strings": {
+      "import": "./dist/strings/index.js",
+      "require": "./dist/strings/index.cjs",
+      "types": "./dist/strings/index.d.ts"
+    },
+    "./arrays": {
+      "import": "./dist/arrays/index.js",
+      "require": "./dist/arrays/index.cjs",
+      "types": "./dist/arrays/index.d.ts"
+    },
+    "./objects": {
+      "import": "./dist/objects/index.js",
+      "require": "./dist/objects/index.cjs",
+      "types": "./dist/objects/index.d.ts"
+    },
+    "./dates": {
+      "import": "./dist/dates/index.js",
+      "require": "./dist/dates/index.cjs",
+      "types": "./dist/dates/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "keywords": [
+    "utils",
+    "utilities",
+    "helpers",
+    "strings",
+    "arrays",
+    "objects",
+    "dates",
+    "toolkit",
+    "corekit"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clemdevlin/devlin-utils"
+  }
+}
